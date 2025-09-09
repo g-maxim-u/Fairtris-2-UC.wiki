@@ -1,4 +1,4 @@
-![controller.png](https://github.com/furious-programming/Fairtris-2-UC/blob/master/wiki/controller.png)
+![controller.png](https://github.com/g-maxim-u/Fairtris-2-UC/blob/master/wiki/controller.png)
 
 The functionality of this screen is identical to the **[Set up keyboard](Set-up-keyboard)** screen, except for mapping USB controllers. Use the <kbd>↑</kbd> <kbd>↓</kbd> keys to navigate and the <kbd>Enter</kbd> key to choose the selected item. You can also use the <kbd>Escape</kbd> key to go back to the **[Game options](Game-options)** screen.
 
