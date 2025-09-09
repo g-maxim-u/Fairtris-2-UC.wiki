@@ -1,12 +1,12 @@
 Welcome to the **Fairtris 2** wiki!
 
-If you want to download the latest version of the game, go to the **[releases page](https://github.com/furious-programming/Fairtris-2-UC/releases)**, where you will find both the release versions and the full source code for this project. To find out more about what it is and how it works, see the information below as well as the rest of the wiki pages.
+If you want to download the latest version of the game, go to the **[releases page](https://github.com/g-maxim-u/Fairtris-2-UC/releases)**, where you will find both the release versions and the full source code for this project. To find out more about what it is and how it works, see the information below as well as the rest of the wiki pages.
 
 &nbsp;
 
 # What is Fairtris 2?
 
-**[Fairtris 2](https://github.com/furious-programming/Fairtris-2-UC)** is a video game, a clone of the 35-year-old **[Tetris®](https://en.wikipedia.org/wiki/Tetris_(NES_video_game))** produced by **[Nintendo](https://www.nintendo.com)** for the **[Famicom](https://en.wikipedia.org/wiki/Nintendo_Entertainment_System)** and **[NES](https://en.wikipedia.org/wiki/Nintendo_Entertainment_System)** consoles, designed mainly for modern desktop platforms. It is the successor to the first Fairtris** video game, with refreshed graphics, newly defined functionality and introducing a number of new features that ensure even more fun.
+**[Fairtris 2](https://github.com/g-maxim-u/Fairtris-2-UC)** is a video game, a clone of the 35-year-old **[Tetris®](https://en.wikipedia.org/wiki/Tetris_(NES_video_game))** produced by **[Nintendo](https://www.nintendo.com)** for the **[Famicom](https://en.wikipedia.org/wiki/Nintendo_Entertainment_System)** and **[NES](https://en.wikipedia.org/wiki/Nintendo_Entertainment_System)** consoles, designed mainly for modern desktop platforms. It is the successor to the first Fairtris** video game, with refreshed graphics, newly defined functionality and introducing a number of new features that ensure even more fun.
 
 &nbsp;
 
@@ -20,13 +20,13 @@ The first **Fairtris** was mainly an experiment to create the classic **[Tetris�
 
 ## Removed compatibility with Nintendo Tetris®
 
-**[Fairtris 2](https://github.com/furious-programming/Fairtris-2-UC)** has been redefined, new goals have been defined. The decision has been made to discontinue compatibility support with classic **[Tetris®](https://en.wikipedia.org/wiki/Tetris_(NES_video_game))** and tools such as **[NestrisChamps](https://nestrischamps.herokuapp.com/)** and **[Maxout Club](https://maxoutclub.com/)**. The new version should have the shape of a typical game, not an experimental tool for testing various algorithms. Everything related to compatibility with the progenitor has been removed. This is mainly about the classic theme and aspect ratio, as well as the classic, clumsy control mechanics and **hard-drop**, which was an experiment. Transition to level `19` no longer has any significance, and there is no killscreen at level `29`, which is such a high speed of falling pieces that further play becomes practically impossible. Speedrun and qualification modes have also been removed, as well as support for setting a fixed seed for RNG.
+**[Fairtris 2](https://github.com/g-maxim-u/Fairtris-2-UC)** has been redefined, new goals have been defined. The decision has been made to discontinue compatibility support with classic **[Tetris®](https://en.wikipedia.org/wiki/Tetris_(NES_video_game))** and tools such as **[NestrisChamps](https://nestrischamps.herokuapp.com/)** and **[Maxout Club](https://maxoutclub.com/)**. The new version should have the shape of a typical game, not an experimental tool for testing various algorithms. Everything related to compatibility with the progenitor has been removed. This is mainly about the classic theme and aspect ratio, as well as the classic, clumsy control mechanics and **hard-drop**, which was an experiment. Transition to level `19` no longer has any significance, and there is no killscreen at level `29`, which is such a high speed of falling pieces that further play becomes practically impossible. Speedrun and qualification modes have also been removed, as well as support for setting a fixed seed for RNG.
 
 &nbsp;
 
 ## New game design and aspect ratio
 
-The new version of **[Fairtris](https://github.com/furious-programming/Fairtris-2-UC)** has one, richer graphics design and the game image is rendered in `16:10` aspect ratio, which is the standard for modern LCD displays. Instead of flat characters, piece bricks and other game objects, the new version uses more colors and subtle gradients, as well as more animated elements, including the main background for all game screens. Two-color counters for various game counters were also used, with dark gray placeholders resembling electronic displays. Now it feels more like a **[SNES](https://en.wikipedia.org/wiki/Super_Nintendo_Entertainment_System)** game instead of an **[NES](https://en.wikipedia.org/wiki/Nintendo_Entertainment_System)** game.
+The new version of **[Fairtris](https://github.com/g-maxim-u/Fairtris-2-UC)** has one, richer graphics design and the game image is rendered in `16:10` aspect ratio, which is the standard for modern LCD displays. Instead of flat characters, piece bricks and other game objects, the new version uses more colors and subtle gradients, as well as more animated elements, including the main background for all game screens. Two-color counters for various game counters were also used, with dark gray placeholders resembling electronic displays. Now it feels more like a **[SNES](https://en.wikipedia.org/wiki/Super_Nintendo_Entertainment_System)** game instead of an **[NES](https://en.wikipedia.org/wiki/Nintendo_Entertainment_System)** game.
 
 &nbsp;
 
@@ -38,7 +38,7 @@ The controls have been unified, only the best mechanics have been selected, ensu
 
 ## New game goal
 
-In the first **Fairtris**, just like in the classic **[Tetris®](https://en.wikipedia.org/wiki/Tetris_(NES_video_game))**, the goal was to collect as many points as possible and reach level `29`, at which most of the time the game ended (killscreen). **[Fairtris 2](https://github.com/furious-programming/Fairtris-2-UC)** does not have any killscreen limitations. The maximum falling speed of the pieces has been set to that of level `19`, which ensures an infinitely long gameplay. However, this still does not change the fact that playing at this speed is difficult and requires a lot of experience, so the bar is still set high.
+In the first **Fairtris**, just like in the classic **[Tetris®](https://en.wikipedia.org/wiki/Tetris_(NES_video_game))**, the goal was to collect as many points as possible and reach level `29`, at which most of the time the game ended (killscreen). **[Fairtris 2](https://github.com/g-maxim-u/Fairtris-2-UC)** does not have any killscreen limitations. The maximum falling speed of the pieces has been set to that of level `19`, which ensures an infinitely long gameplay. However, this still does not change the fact that playing at this speed is difficult and requires a lot of experience, so the bar is still set high.
 
 To diversify the gameplay, support for glitched colors of pieces and stack bricks has been added, consistent with that existing in **Nintendo Tetris®**. These glitched colors, as in the original, are used at levels `138` to `255`, which requires clearing over `1,300` lines. In the original, the pieces in some levels were black and therefore almost invisible, which made playing very difficult. Since the new version of **Fairtris** uses gentle gradients, also for pieces and the content of the stack, the colors can be consistent with the predecessor while not being unfair.
 
@@ -86,4 +86,4 @@ If you are using **Free Pascal IDE** or regular text editor such as **Notepad++*
 
 # License
 
-Information on the license can be found in the **[LICENSE](https://github.com/furious-programming/Fairtris-2-UC/blob/master/LICENSE)** file. In general, this project is also completely free, you can use it for whatever purpose you want, both the entire game and parts of it. So play, share, fork, modify — do what you want, I still don't give a shit about it.
+Information on the license can be found in the **[LICENSE](https://github.com/g-maxim-u/Fairtris-2-UC/blob/master/LICENSE)** file. In general, this project is also completely free, you can use it for whatever purpose you want, both the entire game and parts of it. So play, share, fork, modify — do what you want, I still don't give a shit about it.
