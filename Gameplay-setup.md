@@ -1,4 +1,4 @@
-![setup.png](https://github.com/furious-programming/Fairtris-2-UC/blob/master/wiki/setup.png)
+![setup.png](https://github.com/g-maxim-u/Fairtris-2-UC/blob/master/wiki/setup.png)
 
 Menu for selecting game settings and starting the game. Use the <kbd>↑</kbd> <kbd>↓</kbd> keys to navigate, <kbd>←</kbd> <kbd>→</kbd> keys to change the value of the selected item, the <kbd>Enter</kbd> key to choose the selected item and the <kbd>Escape</kbd> key to go back to the **[Main menu](Main-menu)** screen.
 
