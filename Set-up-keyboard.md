@@ -1,4 +1,4 @@
-![keyboard.png](https://github.com/furious-programming/Fairtris-2-UC/blob/master/wiki/keyboard.png)
+![keyboard.png](https://github.com/g-maxim-u/Fairtris-2-UC/blob/master/wiki/keyboard.png)
 
 Keyboard key mapping menu. Use the <kbd>↑</kbd> <kbd>↓</kbd> keys to navigate and the <kbd>Enter</kbd> key to choose the selected item. You can also use the <kbd>Escape</kbd> key to go back to the **[Game options](Game-options)** screen.
 
