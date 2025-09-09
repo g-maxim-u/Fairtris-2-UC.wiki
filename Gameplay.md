@@ -1,4 +1,4 @@
-![game.png](https://github.com/furious-programming/Fairtris-2-UC/blob/master/wiki/game.png)
+![game.png](https://github.com/g-maxim-u/Fairtris-2-UC/blob/master/wiki/game.png)
 
 Use the <kbd>←</kbd> <kbd>→</kbd> buttons to shift the pieces — you can press them quickly or use the automatic shifting function called **[DAS](https://www.youtube.com/watch?v=JeccfAI_ujo)** by holding the <kbd>←</kbd> <kbd>→</kbd> buttons. The charging time of the **DAS** and the speed of shifting depends on the selected **[Game region](Game-regions)** and the shifting speed settings in the **[Game options](Game-options)** screen. To rotate the pieces, use the <kbd>B</kbd> and <kbd>A</kbd> buttons (counterclockwise and clockwise respectively).
 
@@ -24,7 +24,7 @@ On the right side there is a `SCORE` counter, showing the current total number o
 
 # Top out
 
-![topout.png](https://github.com/furious-programming/Fairtris-2-UC/blob/master/wiki/topout.png)
+![topout.png](https://github.com/g-maxim-u/Fairtris-2-UC/blob/master/wiki/topout.png)
 
 The game ends when the current shape of the stack prevents the next piece from spawning, i.e. when any brick of the stack takes the place for the spawned piece. In this case, the top out sound is played and the game waits for you to press the button and go to the **[Game summary](Game-summary)** screen.
 
@@ -32,8 +32,8 @@ The game ends when the current shape of the stack prevents the next piece from s
 
 # Glitchy stack and piece colors
 
-![glitch.png](https://github.com/furious-programming/Fairtris-2-UC/blob/master/wiki/glitch.png)
+![glitch.png](https://github.com/g-maxim-u/Fairtris-2-UC/blob/master/wiki/glitch.png)
 
 After beating level `137`, i.e. clearing over `1,300` lines, the game starts rendering the stack and pieces using unusual color palettes. These glitched colors are used until level `255`. This is a feature consistent with the behavior of **[Nintendo Tetris®](https://en.wikipedia.org/wiki/Tetris_(NES_video_game))**, whose developers did not predict that anyone would be able to get this far.
 
-**[Fairtris 2](https://github.com/furious-programming/Fairtris-2-UC)** uses exactly the same glitchy color palettes, but due to the capped maximum falling speed of the pieces to a reasonable and playable one, it allows you to play theoretically endlessly, including at such far levels. However, this does not change the fact that to reach levels with glitched colors, you not only need to have strong skill, but also endurance, because it will take about an hour of stacking. The ultimate achievement is to reach and beat level `255`, which requires approximately two hours of gameplay and will be rewarded with a secret screen!
+**[Fairtris 2](https://github.com/g-maxim-u/Fairtris-2-UC)** uses exactly the same glitchy color palettes, but due to the capped maximum falling speed of the pieces to a reasonable and playable one, it allows you to play theoretically endlessly, including at such far levels. However, this does not change the fact that to reach levels with glitched colors, you not only need to have strong skill, but also endurance, because it will take about an hour of stacking. The ultimate achievement is to reach and beat level `255`, which requires approximately two hours of gameplay and will be rewarded with a secret screen!
