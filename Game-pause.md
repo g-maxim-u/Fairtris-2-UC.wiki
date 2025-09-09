@@ -1,4 +1,4 @@
-![pause.png](https://github.com/furious-programming/Fairtris-2-UC/blob/master/wiki/pause.png)
+![pause.png](https://github.com/g-maxim-u/Fairtris-2-UC/blob/master/wiki/pause.png)
 
 When you pause the game, this screen will appear. Use the <kbd>↑</kbd> <kbd>↓</kbd> buttons to navigate and the <kbd>A</kbd> or <kbd>Start</kbd> button to choose the selected option.
 
