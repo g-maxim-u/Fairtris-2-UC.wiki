@@ -1,4 +1,4 @@
-![menu.png](https://github.com/furious-programming/Fairtris-2-UC/blob/master/wiki/menu.png)
+![menu.png](https://github.com/g-maxim-u/Fairtris-2-UC/blob/master/wiki/menu.png)
 
 The main menu of the game to choose what you want to do. Use the <kbd>↑</kbd> <kbd>↓</kbd> keys to navigate and the <kbd>Enter</kbd> key to choose the selected item.
 
