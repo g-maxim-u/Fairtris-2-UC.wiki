@@ -1,4 +1,4 @@
-**[Fairtris 2](https://github.com/furious-programming/Fairtris-2-UC)** supports exactly the same regional versions as **[Nintendo Tetris®](https://en.wikipedia.org/wiki/Tetris_(NES_video_game))**, i.e. **NTSC** and **PAL**. Changing the region in the **[Gameplay setup](Gameplay-setup)** screen results in an immediate change of the game framerate, which is valid both in the gameplay screen and in all menus. The game has separate sound sets for the **[NTSC](#ntsc)** and **[PAL](#pal)** regions that are respected by the selected game region.
+**[Fairtris 2](https://github.com/g-maxim-u/Fairtris-2-UC)** supports exactly the same regional versions as **[Nintendo Tetris®](https://en.wikipedia.org/wiki/Tetris_(NES_video_game))**, i.e. **NTSC** and **PAL**. Changing the region in the **[Gameplay setup](Gameplay-setup)** screen results in an immediate change of the game framerate, which is valid both in the gameplay screen and in all menus. The game has separate sound sets for the **[NTSC](#ntsc)** and **[PAL](#pal)** regions that are respected by the selected game region.
 
 &nbsp;
 
