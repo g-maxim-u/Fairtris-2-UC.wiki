@@ -1,4 +1,4 @@
-![summary.png](https://github.com/furious-programming/Fairtris-2-UC/blob/master/wiki/summary.png)
+![summary.png](https://github.com/g-maxim-u/Fairtris-2-UC/blob/master/wiki/summary.png)
 
 Screen with the basic statistics of the game played. Use the <kbd>↑</kbd> <kbd>↓</kbd> keys to navigate and the <kbd>Enter</kbd> key to choose the selected item. You can also use the <kbd>Escape</kbd> key to return to the **[Gameplay setup](Gameplay-setup)** screen.
 
@@ -14,7 +14,7 @@ This counter shows the number of points per line. The more lines cleared at once
 
 ## Lines cleared
 
-This counter shows the total number of lines cleared. Here, too, the more the better. Remember that to reach levels with **[glitched colors](https://github.com/furious-programming/Fairtris-2-UC/wiki/Gameplay#glitchy-stack-and-piece-colors)**, you need to clear over `1,300` lines, which may require continuous stacking for almost an hour at the highest supported speed.
+This counter shows the total number of lines cleared. Here, too, the more the better. Remember that to reach levels with **[glitched colors](https://github.com/g-maxim-u/Fairtris-2-UC/wiki/Gameplay#glitchy-stack-and-piece-colors)**, you need to clear over `1,300` lines, which may require continuous stacking for almost an hour at the highest supported speed.
 
 ## Lines burned
 
