@@ -1,4 +1,4 @@
-![bsod.png](https://github.com/furious-programming/Fairtris-2-UC/blob/master/wiki/bsod.png)
+![bsod.png](https://github.com/g-maxim-u/Fairtris-2-UC/blob/master/wiki/bsod.png)
 
 &nbsp;
 
