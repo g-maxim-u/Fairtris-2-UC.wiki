@@ -1,4 +1,4 @@
-After extracting the game files from the **[release archive](https://github.com/furious-programming/Fairtris-2-UC/releases/tag/v.2.1.2)**, run the executable file. For the first time, the game starts in the exclusive video mode on the main screen and with the current resolution of that screen, grabbing the mouse cursor and hiding it.
+After extracting the game files from the **[release archive](https://github.com/g-maxim-u/Fairtris-2-UC/releases/tag/v.2.1.2)**, run the executable file. For the first time, the game starts in the exclusive video mode on the main screen and with the current resolution of that screen, grabbing the mouse cursor and hiding it.
 
 &nbsp;
 
